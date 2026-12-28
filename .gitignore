@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ruff_cache/
+*.hdf5
+*.h5
+*.mp4
+/dvcache/
+/ref/
