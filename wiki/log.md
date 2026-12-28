@@ -1,5 +1,10 @@
 # Log (newest first)
 
+## 2026-12-28 — packing question started, blocked on Dataverse
+- Dataverse was down, so nothing was downloaded or packed. Measured lossless and
+  lossy re-encoding on one local front-camera clip, and estimated where the
+  49 GB is ([concept-single-file-packing.md](concept-single-file-packing.md)).
+
 ## 2026-12-28 — ABTS no longer uses this repo
 - The ABTS benchmark moved from aurora to [fff](https://github.com/hyoklee/fff)
   and now has its own reader, so nothing outside this repo imports `cte_golf`.

@@ -11,7 +11,7 @@
 - [2026-11-22 sensors](../doc/20261122_golf_clio_cae_dataverse.md) — sensor ranking, clio-core timings, agent runs ([prompt](../doc/20261122_claude_golf.md))
 - [2026-11-27 video](../doc/20261127_golf_video_cae_hdf5.md) — video ingest as HDF5, video features, CPU vs GPU
 - [2026-11-27 video size](../doc/20261127_golf_video_hdf5_size.md) — why the HDF5 videos are smaller than the MP4s
-- [2026-12-16 packing prompt](../doc/20261216_ergo_golf.md) — one HDF5 file for the whole dataset; not answered yet
+- [2026-12-16 packing prompt](../doc/20261216_ergo_golf.md) — one HDF5 file for the whole dataset; partly answered
 
 ## Sources
 
