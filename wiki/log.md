@@ -1,5 +1,9 @@
 # Log (newest first)
 
+## 2026-12-28 — ABTS no longer uses this repo
+- The ABTS benchmark moved from aurora to [fff](https://github.com/hyoklee/fff)
+  and now has its own reader, so nothing outside this repo imports `cte_golf`.
+
 ## 2026-12-28 — repo turned into an LLM wiki
 - Moved all golf files here from [aurora](https://github.com/hyoklee/aurora)
   (at a081261), with the same relative paths: `bench/golf/`, five files in

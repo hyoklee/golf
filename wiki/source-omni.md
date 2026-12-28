@@ -18,9 +18,7 @@ pick members of the remote zips by pattern.
 - `golf` and `golfvideo` each hold a `manifest` blob listing every object.
 
 **Reading back** with [cte_golf.py](../bench/golf/cte_golf.py): `manifest()`,
-`read_array(tag)`, `read_bytes(tag)`, `read_csv(tag)`, `tags(regex)`. The ABTS
-benchmark in [aurora](https://github.com/hyoklee/aurora) imports this module
-from here.
+`read_array(tag)`, `read_bytes(tag)`, `read_csv(tag)`, `tags(regex)`.
 
 **Runtime.** [clio_golf.yaml](../bench/golf/clio_golf.yaml): port 9513, RAM tier
 only, apart from the CLIO agent's own runtime on 9413.
